@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+<rect width="800" height="450" rx="22" fill="#10202a"/>
+<g font-family="system-ui,sans-serif">
+<text x="38" y="48" fill="#fff" font-size="27" font-weight="bold">PlateCheck AI • held-out benchmark</text>
+<text x="38" y="77" fill="#adc4c8" font-size="14">Synthetic data only • 96 plates from 8 unseen batches</text>
+<text x="38" y="118" fill="#fff" font-size="15">Balanced accuracy</text>
+<rect x="200" y="111" width="500" height="17" rx="4" fill="#263c48"/>
+<rect x="200" y="111" width="449.7" height="17" rx="4" fill="#ffb35b"/>
+<text x="711" y="125" fill="#ffb35b" font-size="14">89.9%</text>
+<rect x="200" y="137" width="500" height="17" rx="4" fill="#263c48"/>
+<rect x="200" y="137" width="420.5" height="17" rx="4" fill="#67e3c5"/>
+<text x="711" y="151" fill="#67e3c5" font-size="14">84.1%</text>
+<text x="38" y="210" fill="#fff" font-size="15">Fault recall</text>
+<rect x="200" y="203" width="500" height="17" rx="4" fill="#263c48"/>
+<rect x="200" y="203" width="409.1" height="17" rx="4" fill="#ffb35b"/>
+<text x="711" y="217" fill="#ffb35b" font-size="14">81.8%</text>
+<rect x="200" y="229" width="500" height="17" rx="4" fill="#263c48"/>
+<rect x="200" y="229" width="340.9" height="17" rx="4" fill="#67e3c5"/>
+<text x="711" y="243" fill="#67e3c5" font-size="14">68.2%</text>
+<text x="38" y="302" fill="#fff" font-size="15">Normal specificity</text>
+<rect x="200" y="295" width="500" height="17" rx="4" fill="#263c48"/>
+<rect x="200" y="295" width="490.4" height="17" rx="4" fill="#ffb35b"/>
+<text x="711" y="309" fill="#ffb35b" font-size="14">98.1%</text>
+<rect x="200" y="321" width="500" height="17" rx="4" fill="#263c48"/>
+<rect x="200" y="321" width="500.0" height="17" rx="4" fill="#67e3c5"/>
+<text x="711" y="335" fill="#67e3c5" font-size="14">100.0%</text>
+<rect x="38" y="405" width="14" height="14" rx="3" fill="#ffb35b"/>
+<text x="61" y="417" fill="#c9d7dc" font-size="14">Rules baseline</text>
+<rect x="283" y="405" width="14" height="14" rx="3" fill="#67e3c5"/>
+<text x="306" y="417" fill="#c9d7dc" font-size="14">Logistic regression</text>
+</g></svg>

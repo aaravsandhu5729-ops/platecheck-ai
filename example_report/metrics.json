@@ -1,0 +1,151 @@
+{
+  "baseline": {
+    "accuracy": 0.90625,
+    "balanced_accuracy": 0.8994755244755245,
+    "f1": 0.8888888888888888,
+    "fn": 8,
+    "fp": 1,
+    "n": 96,
+    "precision": 0.972972972972973,
+    "recall": 0.8181818181818182,
+    "specificity": 0.9807692307692307,
+    "tn": 51,
+    "tp": 36
+  },
+  "data_notice": "Synthetic measurement simulation only; not a clinical or wet-lab validation.",
+  "feature_names": [
+    "z_prime",
+    "negative_mean",
+    "positive_mean",
+    "negative_sd",
+    "positive_sd",
+    "edge_delta",
+    "row_delta",
+    "control_outlier_fraction"
+  ],
+  "holdout_batches": [
+    "B005",
+    "B006",
+    "B010",
+    "B012",
+    "B014",
+    "B019",
+    "B022",
+    "B026"
+  ],
+  "holdout_fault_counts": {
+    "control_noise": 2,
+    "edge_bias": 9,
+    "high_background": 17,
+    "low_separation": 8,
+    "none": 52,
+    "row_drift": 8
+  },
+  "holdout_plates": 96,
+  "logistic_regression": {
+    "accuracy": 0.8541666666666666,
+    "balanced_accuracy": 0.8409090909090908,
+    "f1": 0.8108108108108109,
+    "fn": 14,
+    "fp": 0,
+    "n": 96,
+    "precision": 1.0,
+    "recall": 0.6818181818181818,
+    "specificity": 1.0,
+    "tn": 52,
+    "tp": 30
+  },
+  "model_parameters": {
+    "center": [
+      0.534397191360548,
+      0.1615447881155303,
+      0.875470393939394,
+      0.05326153873155654,
+      0.05608394577739738,
+      0.032525607481060606,
+      0.058060785984848484,
+      0.038470643939393936
+    ],
+    "intercept": -0.366007332245175,
+    "scale": [
+      0.26481536490542906,
+      0.06805427126562047,
+      0.09996920064400798,
+      0.02925042244821544,
+      0.03460470134962784,
+      0.04118370480727932,
+      0.08842433293041128,
+      0.10113190522160655
+    ],
+    "weights": [
+      -0.8437152191106346,
+      0.7939168597128218,
+      -0.6792979203448655,
+      0.5268041766148678,
+      0.5776576030592822,
+      0.6481357214765677,
+      0.1806830933294806,
+      0.3652180788595513
+    ]
+  },
+  "per_fault": {
+    "control_noise": {
+      "baseline_correct": 2,
+      "ml_correct": 2,
+      "n": 2
+    },
+    "edge_bias": {
+      "baseline_correct": 8,
+      "ml_correct": 9,
+      "n": 9
+    },
+    "high_background": {
+      "baseline_correct": 16,
+      "ml_correct": 9,
+      "n": 17
+    },
+    "low_separation": {
+      "baseline_correct": 2,
+      "ml_correct": 2,
+      "n": 8
+    },
+    "none": {
+      "baseline_correct": 51,
+      "ml_correct": 52,
+      "n": 52
+    },
+    "row_drift": {
+      "baseline_correct": 8,
+      "ml_correct": 8,
+      "n": 8
+    }
+  },
+  "seed": 42,
+  "total_batches": 30,
+  "total_plates": 360,
+  "train_batches": [
+    "B000",
+    "B001",
+    "B002",
+    "B003",
+    "B004",
+    "B007",
+    "B008",
+    "B009",
+    "B011",
+    "B013",
+    "B015",
+    "B016",
+    "B017",
+    "B018",
+    "B020",
+    "B021",
+    "B023",
+    "B024",
+    "B025",
+    "B027",
+    "B028",
+    "B029"
+  ],
+  "train_plates": 264
+}
